@@ -1,0 +1,7 @@
+interface:
+  display_name: "热点选题skill"
+  short_description: "将今日热点转成个人IP与短视频获客选题和观点"
+  default_prompt: "Use $hot-topic-ip-angles to turn today's hot topics into personal IP and short-video lead-generation topic ideas with viewpoints."
+
+policy:
+  allow_implicit_invocation: true

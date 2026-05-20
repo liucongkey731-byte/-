@@ -1,0 +1,7 @@
+interface:
+  display_name: "观点口播稿skill"
+  short_description: "把选题和观点扩写成抖音可直接口播的长文案技能"
+  default_prompt: "Use $viewpoint-to-monologue to turn a topic and several viewpoints into a Douyin-ready spoken script."
+
+policy:
+  allow_implicit_invocation: true

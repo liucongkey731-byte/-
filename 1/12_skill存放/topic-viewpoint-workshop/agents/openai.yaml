@@ -1,0 +1,7 @@
+interface:
+  display_name: "选题观点共创skill"
+  short_description: "先从选题生成观点方向，再和你确认后再写稿"
+  default_prompt: "Use $topic-viewpoint-workshop to turn a topic into 3 viewpoint directions, discuss them with the user, and wait for confirmation before drafting the final script."
+
+policy:
+  allow_implicit_invocation: true
